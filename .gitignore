@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Environment & Keys
+.env
+backend/.env
+frontend/.env
+vapid_keys.json
+backend/vapid_keys.json
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+tools/

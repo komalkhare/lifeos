@@ -1,0 +1,16 @@
+# Replace lifeos.example.com with your real domain for automatic HTTPS via Let's Encrypt
+lifeos.example.com {
+    encode gzip
+
+    handle /api/* {
+        reverse_proxy 127.0.0.1:8000 {
+            flush_interval -1
+        }
+    }
+
+    handle {
+        root * /var/www/my-life-os/frontend/dist
+        try_files {path} /index.html
+        file_server
+    }
+}
